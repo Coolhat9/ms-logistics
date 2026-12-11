@@ -1,9 +1,8 @@
-// Firebase ki settings yahan paste karein. Steps README-URDU.txt mein hain.
 window.FIREBASE_CONFIG = {
-  apiKey: "PASTE_API_KEY",
-  authDomain: "PASTE_PROJECT_ID.firebaseapp.com",
-  projectId: "PASTE_PROJECT_ID",
-  storageBucket: "PASTE_PROJECT_ID.appspot.com",
-  messagingSenderId: "PASTE_SENDER_ID",
-  appId: "PASTE_APP_ID"
+  apiKey: "AIzaSyANKm1qheTniZ86yVPzs8enX-p_MGME5OE",
+  authDomain: "ms-logistics-1e9e2.firebaseapp.com",
+  projectId: "ms-logistics-1e9e2",
+  storageBucket: "ms-logistics-1e9e2.firebasestorage.app",
+  messagingSenderId: "6354283146",
+  appId: "1:6354283146:web:042d0f2533660d94175b73"
 };
